@@ -326,31 +326,6 @@
       "category": "Tools",
       "versions": [
         {
-          "version": "0.1.8",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.8/plugin.mcp-0.1.8-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "10bbdb43b4cfe4575db3d70aa6447d2ef4978ed06d36c7faeca5215bb2c25d5c",
-              "key_id": "prod-1",
-              "size": 12809916,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.8/plugin.mcp-0.1.8-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "b4498604314ab0ab3aee8e26bf350a3628bb942bbc337e3420e8badd9e824668",
-              "key_id": "prod-1",
-              "size": 13004444,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ]
-        },
-        {
           "version": "0.1.9",
           "artifacts": [
             {
@@ -395,6 +370,21 @@
               "sha256": "5522e3cc52bbda2b3fde63be36d9ab7784155eb25ea00c61b30094acec63f292",
               "key_id": "prod-1",
               "size": 13317559,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ]
+        },
+        {
+          "version": "0.1.11",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.11/plugin.mcp-0.1.11-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "a8564086ce6a4c078dede62f5847c308a3211c462f9d01a5ef90515c82f1dcbc",
+              "key_id": "prod-1",
+              "size": 13122903,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
             }
