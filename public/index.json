@@ -380,6 +380,16 @@
           "artifacts": [
             {
               "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.10/plugin.mcp-0.1.10-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "2e3a5ef985579eb360895cd873c49d3219a8e4f2892936f4fe3a763338a91cc5",
+              "key_id": "prod-1",
+              "size": 13109307,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            },
+            {
+              "os": "linux",
               "arch": "x86_64",
               "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.10/plugin.mcp-0.1.10-python-cp315-manylinux_2_28-x86_64.tar.zst",
               "sha256": "5522e3cc52bbda2b3fde63be36d9ab7784155eb25ea00c61b30094acec63f292",
