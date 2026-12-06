@@ -55,19 +55,6 @@
       "category": "Weather",
       "versions": [
         {
-          "version": "0.1.26",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-ecowitt-v0.1.26/plugin.ecowitt-0.1.26-linux-x86_64.tar.zst",
-              "sha256": "58b17b742b3eab5af638e5967bcb8c9bc58f79346aab23ba6ae6963ffb1b1ed4",
-              "key_id": "prod-1",
-              "size": 4142364
-            }
-          ]
-        },
-        {
           "version": "0.1.27",
           "artifacts": [
             {
@@ -90,6 +77,19 @@
               "sha256": "1e62e56b1631350bf51f8e85c75deddf5b7717b5013e2f1057e7f8df6b750cb6",
               "key_id": "prod-1",
               "size": 4201525
+            }
+          ]
+        },
+        {
+          "version": "0.1.29",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-ecowitt-v0.1.29/plugin.ecowitt-0.1.29-linux-x86_64.tar.zst",
+              "sha256": "edb2beffddd9a608bbbfc977635014dad7a4013e402bbbadc482e9fdc0f90b91",
+              "key_id": "prod-1",
+              "size": 4220800
             }
           ]
         }
