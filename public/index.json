@@ -387,6 +387,16 @@
               "size": 13122903,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
+            },
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.11/plugin.mcp-0.1.11-python-cp315-manylinux_2_28-x86_64.tar.zst",
+              "sha256": "43dbc1b4adb813099a00c64cf0af8eab974474c4330aec8b065c4e3bf75c6794",
+              "key_id": "prod-1",
+              "size": 13327281,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
             }
           ]
         }
