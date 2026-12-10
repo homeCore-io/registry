@@ -326,31 +326,6 @@
       "category": "Tools",
       "versions": [
         {
-          "version": "0.1.10",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.10/plugin.mcp-0.1.10-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "2e3a5ef985579eb360895cd873c49d3219a8e4f2892936f4fe3a763338a91cc5",
-              "key_id": "prod-1",
-              "size": 13109307,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.10/plugin.mcp-0.1.10-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "5522e3cc52bbda2b3fde63be36d9ab7784155eb25ea00c61b30094acec63f292",
-              "key_id": "prod-1",
-              "size": 13317559,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ]
-        },
-        {
           "version": "0.1.11",
           "artifacts": [
             {
@@ -395,6 +370,21 @@
               "sha256": "d72455b3eb8ef829e5a328e14f4580ca5c00e86c9a52d420b2f1a2ac52815a75",
               "key_id": "prod-1",
               "size": 13466189,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ]
+        },
+        {
+          "version": "0.1.13",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.13/plugin.mcp-0.1.13-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "fa07ad4d76a18dea34590d3afe00cf3fc3378fd861c46dfec0c0864fc8e1193d",
+              "key_id": "prod-1",
+              "size": 13279862,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
             }
