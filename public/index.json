@@ -702,19 +702,6 @@
       "category": "Weather",
       "versions": [
         {
-          "version": "0.1.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-weather-v0.1.6/plugin.weather-0.1.6-linux-x86_64.tar.zst",
-              "sha256": "df122c365bd06c2d7b0c6eca3c09603363fc5523e3bc8ffd5c0458ca2b996463",
-              "key_id": "prod-1",
-              "size": 3745391
-            }
-          ]
-        },
-        {
           "version": "0.1.7",
           "artifacts": [
             {
@@ -739,6 +726,20 @@
               "size": 3772194
             }
           ]
+        },
+        {
+          "version": "0.1.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-weather-v0.1.9/plugin.weather-0.1.9-linux-x86_64.tar.zst",
+              "sha256": "beff9c0c7dfed6ee89a2ad92db6e3059d770c6378087225a5b240f7889598704",
+              "key_id": "prod-1",
+              "size": 3780965
+            }
+          ],
+          "min_core": "0.3.0"
         }
       ]
     },
