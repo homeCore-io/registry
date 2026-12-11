@@ -332,31 +332,6 @@
       "category": "Tools",
       "versions": [
         {
-          "version": "0.1.12",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.12/plugin.mcp-0.1.12-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "ab875bb8ad4c43509b605782cccc7f9da5e5338c73c6b75de929fc40b583f882",
-              "key_id": "prod-1",
-              "size": 13256361,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.12/plugin.mcp-0.1.12-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "d72455b3eb8ef829e5a328e14f4580ca5c00e86c9a52d420b2f1a2ac52815a75",
-              "key_id": "prod-1",
-              "size": 13466189,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ]
-        },
-        {
           "version": "0.1.13",
           "artifacts": [
             {
@@ -405,8 +380,24 @@
               "abi": "cp315-manylinux_2_28"
             }
           ]
+        },
+        {
+          "version": "0.1.15",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.15/plugin.mcp-0.1.15-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "b15a286e1a557aa97fa035d8c04937684d03c1cc8d3dc0bc23957a86567e69bf",
+              "key_id": "prod-1",
+              "size": 13277989,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ]
         }
-      ]
+      ],
+      "single_instance": true
     },
     {
       "id": "plugin.mysa",
