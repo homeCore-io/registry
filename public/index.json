@@ -155,19 +155,6 @@
       "category": "Hubs",
       "versions": [
         {
-          "version": "0.1.19",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-isy-v0.1.19/plugin.isy-0.1.19-linux-x86_64.tar.zst",
-              "sha256": "4c14d4cd3403569b5e7ba1c1665da2f25ad1d15ceffba67c8e1e8f028d993454",
-              "key_id": "prod-1",
-              "size": 3911978
-            }
-          ]
-        },
-        {
           "version": "0.1.20",
           "artifacts": [
             {
@@ -190,6 +177,20 @@
               "sha256": "12e0c0f65ead7d974ceb1936a9cd8142c859c7da892bf1385ca00231b7ce0f7d",
               "key_id": "prod-1",
               "size": 3915561
+            }
+          ],
+          "min_core": "0.3.0"
+        },
+        {
+          "version": "0.1.22",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-isy-v0.1.22/plugin.isy-0.1.22-linux-x86_64.tar.zst",
+              "sha256": "4cdc02e3946ea1f55cc3e22504af0fc7e93a99f581cfef73909cb5715157fff8",
+              "key_id": "prod-1",
+              "size": 3915195
             }
           ],
           "min_core": "0.3.0"
