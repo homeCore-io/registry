@@ -677,20 +677,6 @@
       "category": "Climate",
       "versions": [
         {
-          "version": "0.1.28",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-thermostat-v0.1.28/plugin.thermostat-0.1.28-linux-x86_64.tar.zst",
-              "sha256": "f633172cd9b5961ddcbe3b54e6b24a25c42c13f817df0c64049538aac8aa414e",
-              "key_id": "prod-1",
-              "size": 4386262
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.29",
           "artifacts": [
             {
@@ -714,6 +700,20 @@
               "sha256": "8c904a98150bb141f3abc9d5748cacdc366183dbb448c0a7e1637e5582fcad54",
               "key_id": "prod-1",
               "size": 4411501
+            }
+          ],
+          "min_core": "0.3.0"
+        },
+        {
+          "version": "0.1.31",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-thermostat-v0.1.31/plugin.thermostat-0.1.31-linux-x86_64.tar.zst",
+              "sha256": "1a3b99e147ae7fb2503ee30247e5d8740a98f053acdcdfdaa3d71fa618bf68cb",
+              "key_id": "prod-1",
+              "size": 4418202
             }
           ],
           "min_core": "0.3.0"
