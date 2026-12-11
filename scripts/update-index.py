@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Add or replace one artifact entry in the registry index.
 
-    python scripts/update-index.py <index.json> <id> <name> <version> <os> <arch> <url> <sha256> [size] [min_core] [description] [runtime] [abi] [category]
+    python scripts/update-index.py <index.json> <id> <name> <version> <os> <arch> <url> <sha256> [size] [min_core] [description] [runtime] [abi] [category] [single_instance]
 
 Idempotent: replaces the artifact for the same (id, version, os, arch, runtime,
 abi), creating the plugin/version entries as needed. Writes stable, sorted JSON
@@ -14,6 +14,10 @@ release to carry one wins.
 
 `category` groups the plugin in the web app's Catalog (Lighting, Media, …);
 like `description` it is plugin-level, and blank keeps the indexed one.
+
+`single_instance` is `true` for a plugin that runs once per homeCore (the
+Assistant): core then installs no second copy of it. `false` clears it, blank
+keeps what is indexed. Absent from the index unless true.
 
 `runtime` and `abi` describe artifacts that are not native binaries. `runtime`
 defaults to "native", which is what every entry published before plugin
@@ -35,6 +39,9 @@ description = sys.argv[11] if len(sys.argv) > 11 else ""
 runtime = (sys.argv[12] if len(sys.argv) > 12 else "") or "native"
 abi = sys.argv[13] if len(sys.argv) > 13 else ""
 category = sys.argv[14] if len(sys.argv) > 14 else ""
+single_instance = sys.argv[15] if len(sys.argv) > 15 else ""
+if single_instance not in ("", "true", "false"):
+    sys.exit("single_instance is true, false or blank")
 
 if runtime != "native" and not abi:
     sys.exit(f"a {runtime} artifact must carry an abi — without one it cannot be matched to a runtime")
@@ -58,6 +65,10 @@ plug.setdefault("description", "")
 if category:
     plug["category"] = category
 plug.setdefault("category", "")
+if single_instance == "true":
+    plug["single_instance"] = True
+elif single_instance == "false":
+    plug.pop("single_instance", None)
 plug.setdefault("versions", [])
 
 ver = next((v for v in plug["versions"] if v["version"] == version), None)
