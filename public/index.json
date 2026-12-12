@@ -628,20 +628,6 @@
       "category": "Media",
       "versions": [
         {
-          "version": "0.1.28",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-sonos-v0.1.28/plugin.sonos-0.1.28-linux-x86_64.tar.zst",
-              "sha256": "3dfd1735b3b5129b4228870c6497fd1436e9a46ec2c3d0683df8bf61b0a8ed2e",
-              "key_id": "prod-1",
-              "size": 3365226
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.29",
           "artifacts": [
             {
@@ -665,6 +651,20 @@
               "sha256": "2ce7994a914caec4565f2c88d6c8c3f44da0f78f4925dab017adbf97f42f6300",
               "key_id": "prod-1",
               "size": 3387310
+            }
+          ],
+          "min_core": "0.3.0"
+        },
+        {
+          "version": "0.1.31",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-sonos-v0.1.31/plugin.sonos-0.1.31-linux-x86_64.tar.zst",
+              "sha256": "080f91442694776903860ead8f2d8152e9e49ccc7dfa00847c599ff4cf0a2129",
+              "key_id": "prod-1",
+              "size": 3412001
             }
           ],
           "min_core": "0.3.0"
