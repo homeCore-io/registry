@@ -578,20 +578,6 @@
       "category": "Media",
       "versions": [
         {
-          "version": "0.1.21",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-roku-v0.1.21/plugin.roku-0.1.21-linux-x86_64.tar.zst",
-              "sha256": "c2d5fb68622c79febe862ee1483847b1859e253652a4bfd734c40a359c129642",
-              "key_id": "prod-1",
-              "size": 4158947
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.22",
           "artifacts": [
             {
@@ -615,6 +601,20 @@
               "sha256": "7a751b34bbdf4298f1ebdb58ae863d29ece84e074c66c1d817e747e23c279dc4",
               "key_id": "prod-1",
               "size": 4167340
+            }
+          ],
+          "min_core": "0.3.0"
+        },
+        {
+          "version": "0.1.24",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-roku-v0.1.24/plugin.roku-0.1.24-linux-x86_64.tar.zst",
+              "sha256": "d2bb426d6f73dd461aa18fed9e9e5468c6f1322db424329294df09b1c19fad97",
+              "key_id": "prod-1",
+              "size": 4189045
             }
           ],
           "min_core": "0.3.0"
