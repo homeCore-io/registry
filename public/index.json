@@ -528,20 +528,6 @@
       "category": "Security",
       "versions": [
         {
-          "version": "0.1.12",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-reolink-v0.1.12/plugin.reolink-0.1.12-linux-x86_64.tar.zst",
-              "sha256": "472fa1ab31887cc8b8685bbcd19ec3a5db294542db13ece26e5bde74e13ba6b0",
-              "key_id": "prod-1",
-              "size": 3890868
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.13",
           "artifacts": [
             {
@@ -565,6 +551,20 @@
               "sha256": "bf999f86d7f04b70bbe6d8958651437d3f2121a7642f6f5002d84c50495fea39",
               "key_id": "prod-1",
               "size": 3900992
+            }
+          ],
+          "min_core": "0.3.0"
+        },
+        {
+          "version": "0.1.15",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-reolink-v0.1.15/plugin.reolink-0.1.15-linux-x86_64.tar.zst",
+              "sha256": "1a28df4d5a4da59363037a0d1f8d47a657d15e920fd5a8b5c5d8f1b6c1ce70a5",
+              "key_id": "prod-1",
+              "size": 3951579
             }
           ],
           "min_core": "0.3.0"
