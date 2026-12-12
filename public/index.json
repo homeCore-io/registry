@@ -778,20 +778,6 @@
       "category": "Lighting",
       "versions": [
         {
-          "version": "0.1.32",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-wled-v0.1.32/plugin.wled-0.1.32-linux-x86_64.tar.zst",
-              "sha256": "d4a37b79c7455070e751aad5c0f50c08a0ec7c1411dd1a2c9aec49745eb514cb",
-              "key_id": "prod-1",
-              "size": 4756681
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.33",
           "artifacts": [
             {
@@ -815,6 +801,20 @@
               "sha256": "f679d8b765bdfb3eb1d15d6e66f2a1c0beeca1e905a15b31e2e310797d28515a",
               "key_id": "prod-1",
               "size": 4776976
+            }
+          ],
+          "min_core": "0.3.0"
+        },
+        {
+          "version": "0.1.35",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-wled-v0.1.35/plugin.wled-0.1.35-linux-x86_64.tar.zst",
+              "sha256": "83630d01ce8e82547f46b082a65f950a55000f1831fe526c53045c1083ec12f6",
+              "key_id": "prod-1",
+              "size": 4812072
             }
           ],
           "min_core": "0.3.0"
