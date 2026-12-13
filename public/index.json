@@ -119,6 +119,16 @@
               "size": 8938598,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
+            },
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.0/plugin.esphome-0.1.0-python-cp315-manylinux_2_28-x86_64.tar.zst",
+              "sha256": "9746147e88b0011618b0336a5f33e3a296024343826a49c4c5aecd15cd5cb2e6",
+              "key_id": "prod-1",
+              "size": 9093452,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
             }
           ],
           "min_core": "0.3.7"
