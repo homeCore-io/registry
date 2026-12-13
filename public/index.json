@@ -344,31 +344,6 @@
       "category": "Tools",
       "versions": [
         {
-          "version": "0.1.14",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.14/plugin.mcp-0.1.14-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "8bf38f056eb97146fd5f088e8d28e7a3f01eecf462251a9a0b17e8960f57b053",
-              "key_id": "prod-1",
-              "size": 13278753,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.1.14/plugin.mcp-0.1.14-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "a07373144bf605ff73a219426b0dc1ea08406bef917775f4c930ff3febd1c248",
-              "key_id": "prod-1",
-              "size": 13503841,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ]
-        },
-        {
           "version": "0.1.15",
           "artifacts": [
             {
@@ -413,6 +388,21 @@
               "sha256": "cc5bd0a1d3fa0d5a5f4a3e5feececd38e5a1ef9682e47f36c6887d4d2a18467e",
               "key_id": "prod-1",
               "size": 13491924,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ]
+        },
+        {
+          "version": "0.2.1",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.1/plugin.mcp-0.2.1-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "3875589c2b25bd5cb6640feb73de7fee27ab9e3ac80be2e770944ee67fc9f6d2",
+              "key_id": "prod-1",
+              "size": 13296734,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
             }
