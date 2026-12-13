@@ -828,20 +828,6 @@
       "category": "Hubs",
       "versions": [
         {
-          "version": "0.1.28",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-yolink-v0.1.28/plugin.yolink-0.1.28-linux-x86_64.tar.zst",
-              "sha256": "e979618ed1ae1302efc8a7df3672253778d156315c13fb79efa9c39707f13fe7",
-              "key_id": "prod-1",
-              "size": 3910892
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.29",
           "artifacts": [
             {
@@ -868,6 +854,20 @@
             }
           ],
           "min_core": "0.3.0"
+        },
+        {
+          "version": "0.2.0",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-yolink-v0.2.0/plugin.yolink-0.2.0-linux-x86_64.tar.zst",
+              "sha256": "65f8e66901e48247278651f91aae609355c113bae6f20b238251f019177fe4ff",
+              "key_id": "prod-1",
+              "size": 3945334
+            }
+          ],
+          "min_core": "0.3.5"
         }
       ]
     },
