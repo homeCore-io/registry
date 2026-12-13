@@ -478,20 +478,6 @@
       "category": "Climate",
       "versions": [
         {
-          "version": "0.1.9",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-nuheat-v0.1.9/plugin.nuheat-0.1.9-linux-x86_64.tar.zst",
-              "sha256": "4253a92d6c99353aa018c7c02980c7c666d48e7a11c3a6a275e58f6f0da39ed6",
-              "key_id": "prod-1",
-              "size": 3978111
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.10",
           "artifacts": [
             {
@@ -518,6 +504,20 @@
             }
           ],
           "min_core": "0.3.0"
+        },
+        {
+          "version": "0.2.0",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-nuheat-v0.2.0/plugin.nuheat-0.2.0-linux-x86_64.tar.zst",
+              "sha256": "6210d71c40921f88b29495cb116c440bae95ff9c7be2b192317d7c2fc23f33da",
+              "key_id": "prod-1",
+              "size": 4035896
+            }
+          ],
+          "min_core": "0.3.5"
         }
       ]
     },
