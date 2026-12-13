@@ -258,32 +258,6 @@
       "category": "Devices",
       "versions": [
         {
-          "version": "0.1.4",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.1.4/plugin.matter-0.1.4-node-node24-glibc_2_28.tar.zst",
-              "sha256": "68122d2141e429e29d7cfc8f2801805533b7fb5ab04ddf71da4e5eead0de10e3",
-              "key_id": "prod-1",
-              "size": 10337322,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.1.4/plugin.matter-0.1.4-node-node24-glibc_2_28.tar.zst",
-              "sha256": "68122d2141e429e29d7cfc8f2801805533b7fb5ab04ddf71da4e5eead0de10e3",
-              "key_id": "prod-1",
-              "size": 10337322,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28"
-            }
-          ],
-          "min_core": "0.3.0"
-        },
-        {
           "version": "0.1.5",
           "artifacts": [
             {
@@ -334,6 +308,22 @@
             }
           ],
           "min_core": "0.3.0"
+        },
+        {
+          "version": "0.2.0",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.0/plugin.matter-0.2.0-node-node24-glibc_2_28.tar.zst",
+              "sha256": "b75981ef16c2899e4e95cab651e97acaf21ff458443b566369d7696ec2ab9f67",
+              "key_id": "prod-1",
+              "size": 10345582,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28"
+            }
+          ],
+          "min_core": "0.3.5"
         }
       ]
     },
