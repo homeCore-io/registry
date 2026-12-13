@@ -102,6 +102,31 @@
       ]
     },
     {
+      "id": "plugin.esphome",
+      "name": "ESPHome",
+      "description": "ESPHome boards and devices, over ESPHome's native API",
+      "category": "Devices",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.0/plugin.esphome-0.1.0-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "756485ab378564832dda37a80a678250718ba451c82fb5ba78ac21c25e721872",
+              "key_id": "prod-1",
+              "size": 8938598,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ],
+          "min_core": "0.3.7"
+        }
+      ],
+      "single_instance": true
+    },
+    {
       "id": "plugin.hue",
       "name": "Hue",
       "description": "Philips Hue lights, groups and scenes, via the Hue bridge",
