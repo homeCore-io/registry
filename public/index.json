@@ -108,32 +108,6 @@
       "category": "Devices",
       "versions": [
         {
-          "version": "0.1.1",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.1/plugin.esphome-0.1.1-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "58f2daf00f2ef677b2717b530a8a37dbf2e02d583972d4701f95a25cee116341",
-              "key_id": "prod-1",
-              "size": 8939810,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.1/plugin.esphome-0.1.1-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "b1c1c8d9c11fdc3153ad05b5227dbed2b84093fc4c7e1b02bc2201a148fc040f",
-              "key_id": "prod-1",
-              "size": 9098436,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.1.2",
           "artifacts": [
             {
@@ -179,6 +153,22 @@
               "sha256": "d71c3d389d8217eeec056506081f00c6d147cc6dd651b35de2e5b7a3312b2b05",
               "key_id": "prod-1",
               "size": 9106714,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ],
+          "min_core": "0.3.7"
+        },
+        {
+          "version": "0.1.4",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.4/plugin.esphome-0.1.4-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "b82de541b1667bb4ba8293c6e2dd25f6acc4595cc6433d50008590934f60ed3b",
+              "key_id": "prod-1",
+              "size": 8963165,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
             }
