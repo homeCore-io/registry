@@ -189,6 +189,28 @@
       "single_instance": true
     },
     {
+      "id": "plugin.espresense",
+      "name": "ESPresense",
+      "description": "Room presence from ESPresense Bluetooth nodes: who is in which room, and room scenes that follow them",
+      "category": "Presence",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-espresense-v0.1.0/plugin.espresense-0.1.0-linux-x86_64.tar.zst",
+              "sha256": "9d52da902fcb0d7a5fc7dea80761c5cdb22a89d3e9261f30f9c07632802dea85",
+              "key_id": "prod-1",
+              "size": 4100529
+            }
+          ],
+          "min_core": "0.3.11"
+        }
+      ]
+    },
+    {
       "id": "plugin.hue",
       "name": "Hue",
       "description": "Philips Hue lights, groups and scenes, via the Hue bridge",
