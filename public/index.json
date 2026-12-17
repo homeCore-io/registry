@@ -481,31 +481,6 @@
       "category": "Tools",
       "versions": [
         {
-          "version": "0.2.1",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.1/plugin.mcp-0.2.1-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "3875589c2b25bd5cb6640feb73de7fee27ab9e3ac80be2e770944ee67fc9f6d2",
-              "key_id": "prod-1",
-              "size": 13296734,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.1/plugin.mcp-0.2.1-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "79046b388a5c61f5ff94d666443d2eef5880b6ed713b8c678d2ab688de46212e",
-              "key_id": "prod-1",
-              "size": 13494624,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ]
-        },
-        {
           "version": "0.2.2",
           "artifacts": [
             {
@@ -550,6 +525,21 @@
               "sha256": "2d10d5ffd3e5f0fcebfc0190ec8e24d039ce0d4d6fcd823107797393f6eb0162",
               "key_id": "prod-1",
               "size": 13711273,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ]
+        },
+        {
+          "version": "0.2.4",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.4/plugin.mcp-0.2.4-python-cp315-manylinux_2_28-x86_64.tar.zst",
+              "sha256": "bd9d0ed67a68254b5321fd2e4918c3cc34a1eef0652f2b2ae3baaa120bacddd8",
+              "key_id": "prod-1",
+              "size": 13712370,
               "runtime": "python",
               "abi": "cp315-manylinux_2_28"
             }
