@@ -195,20 +195,6 @@
       "category": "Presence",
       "versions": [
         {
-          "version": "0.1.13",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-espresense-v0.1.13/plugin.espresense-0.1.13-linux-x86_64.tar.zst",
-              "sha256": "334adc2f44e5635d69dfc326d47c7855e3cd13434387d31b1c88eadeb8bff06c",
-              "key_id": "prod-1",
-              "size": 4471448
-            }
-          ],
-          "min_core": "0.3.11"
-        },
-        {
           "version": "0.1.14",
           "artifacts": [
             {
@@ -232,6 +218,20 @@
               "sha256": "2d2890cd88cede8cb6b7db0d70ec8e6545bf93e93f179bd4d79816fe4a731180",
               "key_id": "prod-1",
               "size": 4493143
+            }
+          ],
+          "min_core": "0.3.11"
+        },
+        {
+          "version": "0.1.16",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-espresense-v0.1.16/plugin.espresense-0.1.16-linux-x86_64.tar.zst",
+              "sha256": "4991e7146cfba4205c70b71f303ad11292c8687d3b4a5683608f4563da1db289",
+              "key_id": "prod-1",
+              "size": 4501545
             }
           ],
           "min_core": "0.3.11"
