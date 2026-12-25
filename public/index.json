@@ -345,20 +345,6 @@
       "category": "Lighting",
       "versions": [
         {
-          "version": "0.2.2",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-lutron-v0.2.2/plugin.lutron-0.2.2-linux-x86_64.tar.zst",
-              "sha256": "22e126dd672d379d648ded76a40ac33fed9e4f5141b4f3fb111df75aaa3f599e",
-              "key_id": "prod-1",
-              "size": 4179725
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.2.3",
           "artifacts": [
             {
@@ -382,6 +368,20 @@
               "sha256": "e4339fafe116b936dc5aaf47adb9dd6206709d3682eeb6b62e469433133294b7",
               "key_id": "prod-1",
               "size": 4175670
+            }
+          ],
+          "min_core": "0.3.7"
+        },
+        {
+          "version": "0.2.5",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-lutron-v0.2.5/plugin.lutron-0.2.5-linux-x86_64.tar.zst",
+              "sha256": "9792f30130551506783d863744e3b4320db1d7e61e734f28b5266146f780c190",
+              "key_id": "prod-1",
+              "size": 4175954
             }
           ],
           "min_core": "0.3.7"
