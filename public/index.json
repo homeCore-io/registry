@@ -458,6 +458,16 @@
               "size": 10453622,
               "runtime": "node",
               "abi": "node24-glibc_2_28"
+            },
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.3/plugin.matter-0.2.3-node-node24-glibc_2_28.tar.zst",
+              "sha256": "a1b88815e947c3951cd3934c87b87abac50d5d3a6315d2b0b37c6760d1f21907",
+              "key_id": "prod-1",
+              "size": 10453622,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28"
             }
           ],
           "min_core": "0.3.5"
