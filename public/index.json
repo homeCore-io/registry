@@ -451,6 +451,16 @@
           "artifacts": [
             {
               "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.4/plugin.matter-0.2.4-node-node24-glibc_2_28.tar.zst",
+              "sha256": "3edd68edca317cbe607114d4248b63e3b30d232e6848e6d1180705f84bcd56bf",
+              "key_id": "prod-1",
+              "size": 10451910,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28"
+            },
+            {
+              "os": "linux",
               "arch": "x86_64",
               "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.4/plugin.matter-0.2.4-node-node24-glibc_2_28.tar.zst",
               "sha256": "3edd68edca317cbe607114d4248b63e3b30d232e6848e6d1180705f84bcd56bf",
