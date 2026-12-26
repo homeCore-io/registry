@@ -8,20 +8,6 @@
       "category": "Lighting",
       "versions": [
         {
-          "version": "0.2.3",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-caseta-v0.2.3/plugin.caseta-0.2.3-linux-x86_64.tar.zst",
-              "sha256": "e6dfb4d3560d585d417e7a0765f2412772d8e59cfbb09062dfb27831337c10b4",
-              "key_id": "prod-1",
-              "size": 1906523
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.2.4",
           "artifacts": [
             {
@@ -45,6 +31,20 @@
               "sha256": "7155678803c07b5abbe2f4c552d4c49f0754dfbd40c030089d2a915ccde6237c",
               "key_id": "prod-1",
               "size": 1907931
+            }
+          ],
+          "min_core": "0.3.7"
+        },
+        {
+          "version": "0.2.6",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-caseta-v0.2.6/plugin.caseta-0.2.6-linux-x86_64.tar.zst",
+              "sha256": "9d3e5ecf99772c8394f87c54605049d43de356e8b7e8c6cdc69ab3f572a14b75",
+              "key_id": "prod-1",
+              "size": 1911436
             }
           ],
           "min_core": "0.3.7"
