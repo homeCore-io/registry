@@ -1169,6 +1169,18 @@
       "size": 11445039,
       "key_id": "prod-1",
       "upstream": "2.14.4"
+    },
+    {
+      "kind": "zigbee2mqtt",
+      "version": "2.14.4",
+      "abi": "2",
+      "os": "linux",
+      "arch": "x86_64",
+      "url": "https://github.com/homeCore-io/interpreters/releases/download/zigbee2mqtt-2.14.4/zigbee2mqtt-2.14.4-linux-x86_64.tar.zst",
+      "sha256": "7e252fb80dd186fa85ab3a1a5268d3931798cdb1bebec094391a0edd4a09ff47",
+      "size": 11461387,
+      "key_id": "prod-1",
+      "upstream": "2.14.4"
     }
   ]
 }
