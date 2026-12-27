@@ -164,6 +164,16 @@
           "artifacts": [
             {
               "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.8/plugin.esphome-0.1.8-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "25539890b45921081b1d75a49e5849cac855b9d1e7adda9baaff7398386912eb",
+              "key_id": "prod-1",
+              "size": 8978329,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            },
+            {
+              "os": "linux",
               "arch": "x86_64",
               "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.8/plugin.esphome-0.1.8-python-cp315-manylinux_2_28-x86_64.tar.zst",
               "sha256": "8e6e139151a90efaf27b12e573397d7909a5eae3c1b236636c0312adbd025399",
