@@ -14,6 +14,11 @@ newest `--keep` patches of each (kind, abi, os, arch), so the one before stays
 available to roll back to. `eol` applies to the whole minor: a newer entry
 marking it carries over to the older ones still listed.
 
+With `--list engines` the entry goes into the `engines` list instead: programs
+plugins start beside themselves on a runtime (Zigbee2MQTT for the Zigbee
+plugin), in the same shape, where `kind` is the engine (`zigbee2mqtt`) and
+`abi` its series (`2`, the major version a plugin build names).
+
 Writes stable, sorted JSON as update-index.py does; signing is separate.
 """
 import argparse
@@ -41,12 +46,21 @@ def main():
     ap.add_argument("upstream", nargs="?", default="")
     ap.add_argument("eol", nargs="?", default="false")
     ap.add_argument("--keep", type=int, default=3)
+    ap.add_argument("--list", choices=["interpreters", "engines"], default="interpreters")
     a = ap.parse_args()
+    engine = a.list == "engines"
 
     # The same rule homeCore applies to a runtime kind.
     if not re.fullmatch(r"[a-z][a-z0-9]*", a.kind):
         sys.exit(f"kind `{a.kind}` must be lowercase letters and digits, starting with a letter")
-    if not re.fullmatch(r"[a-z]+[0-9]+", a.abi):
+    if engine:
+        if a.kind in ("node", "python"):
+            sys.exit(f"`{a.kind}` is an interpreter, not an engine")
+        if not re.fullmatch(r"[a-z0-9][a-z0-9._]*", a.abi):
+            sys.exit(f"series `{a.abi}` must be one such as 2")
+        if not re.fullmatch(r"\d+\.\d+\.\d+", a.version):
+            sys.exit(f"an engine's version is a release like 2.14.4, not {a.version}")
+    elif not re.fullmatch(r"[a-z]+[0-9]+", a.abi):
         sys.exit(f"abi `{a.abi}` must be a series such as cp313 or node24")
     if a.kind == "node":
         m = re.fullmatch(r"(\d+)\.\d+\.\d+", a.version)
@@ -67,7 +81,7 @@ def main():
     eol = a.eol.strip().lower() in ("true", "1", "yes")
 
     idx = json.load(open(a.path)) if os.path.exists(a.path) else {"schema": "1", "plugins": []}
-    entries = idx.setdefault("interpreters", [])
+    entries = idx.setdefault(a.list, [])
 
     entry = {
         "kind": a.kind,
