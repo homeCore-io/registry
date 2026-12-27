@@ -1009,6 +1009,39 @@
       ]
     },
     {
+      "id": "plugin.zigbee",
+      "name": "Zigbee",
+      "description": "Zigbee devices in homeCore, through Zigbee2MQTT",
+      "category": "Devices",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-zigbee/releases/download/v0.1.0/plugin.zigbee-0.1.0-node-node24-glibc_2_28.tar.zst",
+              "sha256": "a5ac856d6eb73e574efd9b11932cbac1b328491ef622dbff3e3c0ba892ed257c",
+              "key_id": "prod-1",
+              "size": 1312156,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28",
+              "engines": [
+                {
+                  "kind": "zigbee2mqtt",
+                  "series": "2"
+                }
+              ]
+            }
+          ],
+          "min_core": "0.3.20"
+        }
+      ],
+      "topics": [
+        "zigbee2mqtt"
+      ]
+    },
+    {
       "id": "plugin.zwave",
       "name": "Z-Wave",
       "description": "Z-Wave locks, dimmers, switches and sensors, through a zwave-js server",
