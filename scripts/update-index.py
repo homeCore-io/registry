@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Add or replace one artifact entry in the registry index.
 
-    python scripts/update-index.py <index.json> <id> <name> <version> <os> <arch> <url> <sha256> [size] [min_core] [description] [runtime] [abi] [category] [single_instance]
+    python scripts/update-index.py <index.json> <id> <name> <version> <os> <arch> <url> <sha256> [size] [min_core] [description] [runtime] [abi] [category] [single_instance] [engines] [topics]
 
 Idempotent: replaces the artifact for the same (id, version, os, arch, runtime,
 abi), creating the plugin/version entries as needed. Writes stable, sorted JSON
@@ -15,7 +15,10 @@ release to carry one wins.
 `category` groups the plugin in the web app's Catalog (Lighting, Media, …);
 like `description` it is plugin-level, and blank keeps the indexed one.
 
-`single_instance` is `true` for a plugin that runs once per homeCore (the
+`engines` is the engines the build starts beside itself, as `kind:series`
+pairs joined by commas (`zigbee2mqtt:2`); `topics` the MQTT topic branches the
+plugin owns, joined by commas (blank keeps the indexed ones, `none` clears
+them). `single_instance` is `true` for a plugin that runs once per homeCore (the
 Assistant): core then installs no second copy of it. `false` clears it, blank
 keeps what is indexed. Absent from the index unless true.
 
@@ -42,7 +45,25 @@ category = sys.argv[14] if len(sys.argv) > 14 else ""
 single_instance = sys.argv[15] if len(sys.argv) > 15 else ""
 if single_instance not in ("", "true", "false"):
     sys.exit("single_instance is true, false or blank")
+# Engines this build starts beside itself on its runtime, as `kind:series`
+# pairs (`zigbee2mqtt:2`), and the MQTT topic branches the plugin owns. homeCore
+# never opens a package that runs on a runtime, so it reads both here.
+import re
 
+engines = []
+for pair in filter(None, (sys.argv[16] if len(sys.argv) > 16 else "").split(",")):
+    kind, _, series = pair.strip().partition(":")
+    if not re.fullmatch(r"[a-z][a-z0-9]*", kind) or not re.fullmatch(r"[a-z0-9][a-z0-9._]*", series):
+        sys.exit(f"engines: `{pair}` is not kind:series, such as zigbee2mqtt:2")
+    engines.append({"kind": kind, "series": series})
+topics_arg = (sys.argv[17] if len(sys.argv) > 17 else "").strip()
+topics = [t.strip() for t in topics_arg.split(",") if t.strip()] if topics_arg not in ("", "none") else []
+for t in topics:
+    if not re.fullmatch(r"[a-z0-9_-]+", t) or t == "homecore":
+        sys.exit(f"topics: `{t}` is not a topic branch (one level of a-z, 0-9, _ or -, not homecore)")
+
+if engines and runtime == "native":
+    sys.exit("only a build that runs on a runtime can name engines")
 if runtime != "native" and not abi:
     sys.exit(f"a {runtime} artifact must carry an abi — without one it cannot be matched to a runtime")
 if runtime == "native" and abi:
@@ -69,6 +90,11 @@ if single_instance == "true":
     plug["single_instance"] = True
 elif single_instance == "false":
     plug.pop("single_instance", None)
+# Blank keeps the indexed branches; `none` clears them.
+if topics:
+    plug["topics"] = topics
+elif topics_arg == "none":
+    plug.pop("topics", None)
 plug.setdefault("versions", [])
 
 ver = next((v for v in plug["versions"] if v["version"] == version), None)
@@ -87,6 +113,8 @@ if size:
 if runtime != "native":
     art["runtime"] = runtime
     art["abi"] = abi
+if engines:
+    art["engines"] = engines
 
 
 def same_artifact(a):

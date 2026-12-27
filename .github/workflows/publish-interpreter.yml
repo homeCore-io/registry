@@ -5,6 +5,10 @@ name: Publish interpreter to registry
 #   - repository_dispatch(publish-interpreter) from a homeCore-io/interpreters
 #     release, or
 #   - workflow_dispatch (manual) with the same fields.
+# The same job lists an engine (a program a plugin starts beside itself, such
+# as Zigbee2MQTT) in `engines`: repository_dispatch(publish-engine), or
+# workflow_dispatch with `list: engines`. Engines keep their newest six
+# versions, as an older one is the way back from a bad release.
 # See publish.yml for why there is no concurrency group, and why the commit
 # step re-applies onto the fetched index instead of rebasing.
 on:
@@ -20,8 +24,9 @@ on:
       size: { description: 'Size in bytes', default: '0' }
       upstream: { description: 'Upstream release it came from (python-build-standalone release, or the Node.js version)', default: '' }
       eol: { description: 'The minor gets no more fixes', type: boolean, default: false }
+      list: { description: 'interpreters, or engines for a program a plugin starts beside itself', type: choice, options: [interpreters, engines], default: interpreters }
   repository_dispatch:
-    types: [publish-interpreter]
+    types: [publish-interpreter, publish-engine]
 
 permissions:
   contents: write
@@ -53,8 +58,12 @@ jobs:
           IN_SIZE: ${{ inputs.size }}
           IN_UPSTREAM: ${{ inputs.upstream }}
           IN_EOL: ${{ inputs.eol }}
+          ACTION: ${{ github.event.action }}
+          IN_LIST: ${{ inputs.list }}
         run: |
           set -euo pipefail
+          list="${IN_LIST:-interpreters}"
+          if [ "$ACTION" = "publish-engine" ]; then list=engines; fi
           if [ "$EV" = "repository_dispatch" ]; then
             get() { printf '%s' "$P" | python3 -c "import json,sys;v=json.load(sys.stdin).get(sys.argv[1]);print('' if v is None else str(v))" "$1"; }
             kind=$(get kind); version=$(get version); abi=$(get abi)
@@ -65,10 +74,13 @@ jobs:
             os="$IN_OS"; arch="$IN_ARCH"; url="$IN_URL"
             sha256="$IN_SHA256"; size="$IN_SIZE"; upstream="$IN_UPSTREAM"; eol="$IN_EOL"
           fi
-          kind="${kind:-python}"; os="${os:-linux}"; eol="${eol:-false}"
+          if [ "$list" != "engines" ]; then kind="${kind:-python}"; fi
+          [ -n "$kind" ] || { echo "::error::an engine needs its kind"; exit 1; }
+          os="${os:-linux}"; eol="${eol:-false}"
+          keep=3; if [ "$list" = "engines" ]; then keep=6; fi
           [ -n "$version" ] && [ -n "$abi" ] && [ -n "$arch" ] && [ -n "$url" ] && [ -n "$sha256" ] || {
             echo "::error::version, abi, arch, url and sha256 are required"; exit 1; }
-          for k in kind version abi os arch url sha256 size upstream eol; do
+          for k in kind version abi os arch url sha256 size upstream eol list keep; do
             printf '%s=%s\n' "$k" "${!k}" >> "$GITHUB_OUTPUT"
           done
 
@@ -85,13 +97,15 @@ jobs:
           SIZE: ${{ steps.in.outputs.size }}
           UPSTREAM: ${{ steps.in.outputs.upstream }}
           EOL: ${{ steps.in.outputs.eol }}
+          LIST: ${{ steps.in.outputs.list }}
+          KEEP: ${{ steps.in.outputs.keep }}
         run: |
           set -euo pipefail
           git config user.name  "homecore-registry[bot]"
           git config user.email "registry@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
             python scripts/update-interpreters.py public/index.json \
-              "$KIND" "$VERSION" "$ABI" "$OS_" "$ARCH" "$URL" "$SHA256" "$SIZE" "$UPSTREAM" "$EOL" --keep 3
+              "$KIND" "$VERSION" "$ABI" "$OS_" "$ARCH" "$URL" "$SHA256" "$SIZE" "$UPSTREAM" "$EOL" --keep "$KEEP" --list "$LIST"
             python scripts/sign-index.py public/index.json
             git add public/index.json public/index.json.sig
             if git diff --cached --quiet; then

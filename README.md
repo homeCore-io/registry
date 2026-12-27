@@ -70,6 +70,31 @@ each series stay listed. An interpreters release fires
 `publish-interpreter` workflow indexes, signs and commits it. Manual:
 **Actions → "Publish interpreter to registry"**.
 
+## Engines
+
+An engine is a program a plugin starts beside itself on its runtime, too large
+or too tied to one CPU to ship inside the plugin: Zigbee2MQTT for the Zigbee
+plugin. `index.json` lists the builds in `engines`, in an interpreter's shape,
+where `kind` is the engine and `abi` its series (its major version):
+
+```json
+{ "engines": [
+    { "kind": "zigbee2mqtt", "version": "2.14.4", "abi": "2", "os": "linux",
+      "arch": "x86_64", "url": "…", "sha256": "…", "size": 60000000,
+      "key_id": "prod-1", "upstream": "2.14.4" } ] }
+```
+
+A plugin build names what it needs (`"engines": [{"kind": "zigbee2mqtt",
+"series": "2"}]` on its artifact, from `homecore.engines` in its
+`package.json`). homeCore pins the newest of the series when the plugin is
+installed, and moves it only when an admin asks. The newest six versions of a
+series stay listed, so an older one is there to go back to. A release fires
+`repository_dispatch(publish-engine)` with the interpreter's fields; manual:
+**Actions → "Publish interpreter to registry"** with `list: engines`.
+
+A plugin that runs on a runtime and owns MQTT topics outside `homecore/` has
+them on its entry (`"topics": ["zigbee2mqtt"]`, from `homecore.topics`).
+
 ## UI extensions (`extensions.json`)
 
 The web app's UI extensions (drawings and cards its looks can choose, from the
