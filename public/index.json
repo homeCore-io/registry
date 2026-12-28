@@ -1108,6 +1108,22 @@
                   "series": "2"
                 }
               ]
+            },
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-zigbee/releases/download/v0.1.2/plugin.zigbee-0.1.2-node-node24-glibc_2_28.tar.zst",
+              "sha256": "9469282f25b14e0722598591665d623cd6cc62d0a9cb660658c18952d7e6f203",
+              "key_id": "prod-1",
+              "size": 1366458,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28",
+              "engines": [
+                {
+                  "kind": "zigbee2mqtt",
+                  "series": "2"
+                }
+              ]
             }
           ],
           "min_core": "0.3.20"
