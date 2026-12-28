@@ -245,20 +245,6 @@
       "category": "Lighting",
       "versions": [
         {
-          "version": "0.3.10",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-hue-v0.3.10/plugin.hue-0.3.10-linux-x86_64.tar.zst",
-              "sha256": "68d7d4aa8ca7f17f8a442943b46558ff55670a2831a21f20049e4a1569cce125",
-              "key_id": "prod-1",
-              "size": 4675365
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.3.11",
           "artifacts": [
             {
@@ -285,8 +271,23 @@
             }
           ],
           "min_core": "0.3.7"
+        },
+        {
+          "version": "0.3.13",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-hue-v0.3.13/plugin.hue-0.3.13-linux-x86_64.tar.zst",
+              "sha256": "7ffc3e2f7ae447bb4c82a8409bf50b2d34b175ce7a7562659b5f19ab6a9c34c0",
+              "key_id": "prod-1",
+              "size": 4687357
+            }
+          ],
+          "min_core": "0.3.7"
         }
-      ]
+      ],
+      "single_instance": true
     },
     {
       "id": "plugin.isy",
