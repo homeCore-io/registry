@@ -395,32 +395,6 @@
       "category": "Devices",
       "versions": [
         {
-          "version": "0.2.4",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.4/plugin.matter-0.2.4-node-node24-glibc_2_28.tar.zst",
-              "sha256": "3edd68edca317cbe607114d4248b63e3b30d232e6848e6d1180705f84bcd56bf",
-              "key_id": "prod-1",
-              "size": 10451910,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.4/plugin.matter-0.2.4-node-node24-glibc_2_28.tar.zst",
-              "sha256": "3edd68edca317cbe607114d4248b63e3b30d232e6848e6d1180705f84bcd56bf",
-              "key_id": "prod-1",
-              "size": 10451910,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28"
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.5",
           "artifacts": [
             {
@@ -466,6 +440,22 @@
               "sha256": "65c7bec859c57c20ecd5302753a1508e94a3b497603b4435c994f14c14995edf",
               "key_id": "prod-1",
               "size": 10459777,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28"
+            }
+          ],
+          "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.7",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.7/plugin.matter-0.2.7-node-node24-glibc_2_28.tar.zst",
+              "sha256": "a8d00df753fe872fa5ac6187dd3e8d92c33ddb8a64a7e444e27b3233a7a8d124",
+              "key_id": "prod-1",
+              "size": 10460372,
               "runtime": "node",
               "abi": "node24-glibc_2_28"
             }
