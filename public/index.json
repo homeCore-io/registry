@@ -870,20 +870,6 @@
       "category": "Weather",
       "versions": [
         {
-          "version": "0.2.3",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-weather-v0.2.3/plugin.weather-0.2.3-linux-x86_64.tar.zst",
-              "sha256": "6540e32a261aa1dd4a29dbb10796c98483e8cff2dbd0acbf191933079d76157e",
-              "key_id": "prod-1",
-              "size": 3825933
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.4",
           "artifacts": [
             {
@@ -910,8 +896,23 @@
             }
           ],
           "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.6",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-weather-v0.2.6/plugin.weather-0.2.6-linux-x86_64.tar.zst",
+              "sha256": "72c5f701bf63cd81095777033481e5b7994c56541e6e81eb441a62d78bbb94b5",
+              "key_id": "prod-1",
+              "size": 3830447
+            }
+          ],
+          "min_core": "0.3.5"
         }
-      ]
+      ],
+      "single_instance": true
     },
     {
       "id": "plugin.wled",
