@@ -1148,20 +1148,6 @@
       "category": "Hubs",
       "versions": [
         {
-          "version": "0.2.7",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-zwave-v0.2.7/plugin.zwave-0.2.7-linux-x86_64.tar.zst",
-              "sha256": "151bff48e0a9b7111347b64bffffd8bc3107d24c229acf5c32a458f1d0f88b35",
-              "key_id": "prod-1",
-              "size": 3554415
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.8",
           "artifacts": [
             {
@@ -1185,6 +1171,20 @@
               "sha256": "85afb3925ea07014e90cf437d0ce144d55e6001c02c36f0d465366efeb5edf63",
               "key_id": "prod-1",
               "size": 3573250
+            }
+          ],
+          "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.10",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-zwave-v0.2.10/plugin.zwave-0.2.10-linux-x86_64.tar.zst",
+              "sha256": "d0b2a62ebd36973d92386767b769f1a958313f09e8b39cba285ae7e12f5f1684",
+              "key_id": "prod-1",
+              "size": 3603331
             }
           ],
           "min_core": "0.3.5"
