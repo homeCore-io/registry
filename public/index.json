@@ -567,20 +567,6 @@
       "category": "Climate",
       "versions": [
         {
-          "version": "0.2.5",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-mysa-v0.2.5/plugin.mysa-0.2.5-linux-x86_64.tar.zst",
-              "sha256": "87bdab29da446cf18829d075bfa004a1e04a2e050cd138bba9917c8b564126ed",
-              "key_id": "prod-1",
-              "size": 4073851
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.6",
           "artifacts": [
             {
@@ -604,6 +590,20 @@
               "sha256": "1f963a551762d80ca458c34568a8a9211b72faaff74f8b54dc24330d9a085260",
               "key_id": "prod-1",
               "size": 4088314
+            }
+          ],
+          "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.8",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-mysa-v0.2.8/plugin.mysa-0.2.8-linux-x86_64.tar.zst",
+              "sha256": "277fa55ddee4a1986edf07f6b6ffa6cbc8dda71e605a6fcce94653abf753ba7e",
+              "key_id": "prod-1",
+              "size": 4134214
             }
           ],
           "min_core": "0.3.5"
