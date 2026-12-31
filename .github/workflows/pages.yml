@@ -1,6 +1,6 @@
 name: Deploy registry to Pages
 
-# Serves public/ (index.json, index.json.sig, pubkey.txt) at
+# Serves public/ (index.json, index.json.sig, pubkey.txt, icons/) at
 # https://homeCore-io.github.io/registry/ . Runs on any change to public/
 # (the publish workflow commits there) and can be run manually.
 on:

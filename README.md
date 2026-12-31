@@ -95,6 +95,33 @@ series stay listed, so an older one is there to go back to. A release fires
 A plugin that runs on a runtime and owns MQTT topics outside `homecore/` has
 them on its entry (`"topics": ["zigbee2mqtt"]`, from `homecore.topics`).
 
+## Plugin icons (`icons/`)
+
+A plugin may ship an icon, and one for dark themes. Its release uploads them
+as release assets and names them in the dispatch (`about.icon_url`,
+`icon_sha256`, `icon_dark_url`, `icon_dark_sha256`). `publish.yml` fetches
+each, holds it to that sha256, and `scripts/update-icon.py` checks it, copies
+it to `public/icons/<id>.<ext>` (`<id>-dark.<ext>`) and names it on the
+plugin's entry:
+
+```json
+"icon": { "path": "icons/plugin.wled.svg", "sha256": "…", "size": 1234,
+          "type": "image/svg+xml", "version": "0.2.13" }
+```
+
+The icon is the one of the newest version that has a good one. homeCore
+fetches `path` beside the index and holds the file to `sha256` and `size`,
+which the index's signature covers; browsers never ask this site for it.
+
+The rules are in `scripts/icon_check.py`, the same ones homeCore applies when
+it installs a package (core's `plugin_icon.rs`; the community store carries a
+copy): SVG or PNG by content; PNG square, 128 to 512 px, at most 200 KB; SVG
+at most 100 KB with nothing that runs or reaches outside the file. An icon
+that is refused never fails a publish: the version is listed, the icon is not
+used, and the run says why in a warning.
+
+Tests: `python -m unittest discover -s tests`.
+
 ## UI extensions (`extensions.json`)
 
 The web app's UI extensions (drawings and cards its looks can choose, from the
