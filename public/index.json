@@ -446,32 +446,6 @@
       "category": "Devices",
       "versions": [
         {
-          "version": "0.2.7",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.7/plugin.matter-0.2.7-node-node24-glibc_2_28.tar.zst",
-              "sha256": "a8d00df753fe872fa5ac6187dd3e8d92c33ddb8a64a7e444e27b3233a7a8d124",
-              "key_id": "prod-1",
-              "size": 10460372,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.7/plugin.matter-0.2.7-node-node24-glibc_2_28.tar.zst",
-              "sha256": "a8d00df753fe872fa5ac6187dd3e8d92c33ddb8a64a7e444e27b3233a7a8d124",
-              "key_id": "prod-1",
-              "size": 10460372,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28"
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.8",
           "artifacts": [
             {
@@ -522,6 +496,22 @@
             }
           ],
           "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.10",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-matter/releases/download/v0.2.10/plugin.matter-0.2.10-node-node24-glibc_2_28.tar.zst",
+              "sha256": "28a0607adfbbb2af28d09ca98df960d1c8fb6ec5f8b25b3455009440860c109e",
+              "key_id": "prod-1",
+              "size": 10500977,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28"
+            }
+          ],
+          "min_core": "0.3.29"
         }
       ],
       "icon": {
@@ -529,7 +519,7 @@
         "sha256": "442fb96660444343f8432bd3179a56813dd4ff9fd4c9d922f40b8a385e27abcc",
         "size": 16113,
         "type": "image/png",
-        "version": "0.2.9"
+        "version": "0.2.10"
       }
     },
     {
