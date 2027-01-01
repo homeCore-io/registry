@@ -1034,20 +1034,6 @@
       "category": "Lighting",
       "versions": [
         {
-          "version": "0.2.12",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-wled-v0.2.12/plugin.wled-0.2.12-linux-x86_64.tar.zst",
-              "sha256": "18b9dad38937a101b201485ab26e6b6a6b6623523791c078363508ba6f57060d",
-              "key_id": "prod-1",
-              "size": 4880972
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.2.13",
           "artifacts": [
             {
@@ -1074,9 +1060,30 @@
             }
           ],
           "min_core": "0.3.7"
+        },
+        {
+          "version": "0.2.15",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-wled-v0.2.15/plugin.wled-0.2.15-linux-x86_64.tar.zst",
+              "sha256": "88766db9ea1df88ffb664feae3091e5497399da77cbed9071d781595db29cff4",
+              "key_id": "prod-1",
+              "size": 4913492
+            }
+          ],
+          "min_core": "0.3.7"
         }
       ],
-      "single_instance": true
+      "single_instance": true,
+      "icon": {
+        "path": "icons/plugin.wled.png",
+        "sha256": "4cc8b740aa18afab0fc9da2a3a8f7e7f007c484eb0cec52ba429541cc8f19ac4",
+        "size": 3236,
+        "type": "image/png",
+        "version": "0.2.15"
+      }
     },
     {
       "id": "plugin.yolink",
