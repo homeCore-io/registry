@@ -853,20 +853,6 @@
       "category": "Media",
       "versions": [
         {
-          "version": "0.2.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-sonos-v0.2.6/plugin.sonos-0.2.6-linux-x86_64.tar.zst",
-              "sha256": "e39c888017c7d7ff96a316ae033d8cbffeda187cf9a6fd058added9c8ba5615c",
-              "key_id": "prod-1",
-              "size": 3084688
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.7",
           "artifacts": [
             {
@@ -893,9 +879,30 @@
             }
           ],
           "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-sonos-v0.2.9/plugin.sonos-0.2.9-linux-x86_64.tar.zst",
+              "sha256": "6e0d2f7b83817d88c68f1a36a4935335f85db5905e9cc97d1d456bb6d019a573",
+              "key_id": "prod-1",
+              "size": 3136361
+            }
+          ],
+          "min_core": "0.3.5"
         }
       ],
-      "single_instance": true
+      "single_instance": true,
+      "icon": {
+        "path": "icons/plugin.sonos.png",
+        "sha256": "e39fccc2b0ef460e1d90bb18118539ff8116165dc185b46ce6e76e0b14078a6d",
+        "size": 8385,
+        "type": "image/png",
+        "version": "0.2.9"
+      }
     },
     {
       "id": "plugin.thermostat",
