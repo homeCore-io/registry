@@ -1395,6 +1395,18 @@
     },
     {
       "kind": "node",
+      "version": "26.15.1",
+      "abi": "node26",
+      "os": "linux",
+      "arch": "aarch64",
+      "url": "https://github.com/homeCore-io/interpreters/releases/download/node-26.15.1/node-26.15.1-linux-aarch64.tar.zst",
+      "sha256": "f816695906dddbf8d3c426ab496d5da14edfe438bcd620b42bbf58a6499797e0",
+      "size": 35852551,
+      "key_id": "prod-1",
+      "upstream": "v26.15.1"
+    },
+    {
+      "kind": "node",
       "version": "26.13.1",
       "abi": "node26",
       "os": "linux",
