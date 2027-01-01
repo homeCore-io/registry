@@ -1078,20 +1078,6 @@
       "category": "Hubs",
       "versions": [
         {
-          "version": "0.2.10",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-yolink-v0.2.10/plugin.yolink-0.2.10-linux-x86_64.tar.zst",
-              "sha256": "6ee40c26b71244b4f0e2ab1c87a422a276cc6469e98ed95ebefe9114e75e01ef",
-              "key_id": "prod-1",
-              "size": 4121793
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.2.11",
           "artifacts": [
             {
@@ -1118,8 +1104,29 @@
             }
           ],
           "min_core": "0.3.7"
+        },
+        {
+          "version": "0.2.13",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-yolink-v0.2.13/plugin.yolink-0.2.13-linux-x86_64.tar.zst",
+              "sha256": "2fe675d86b12bf6bb9bc5fa0caa07c2f98f8bfe2835819fe1a8353f6715d13f4",
+              "key_id": "prod-1",
+              "size": 4186512
+            }
+          ],
+          "min_core": "0.3.7"
         }
-      ]
+      ],
+      "icon": {
+        "path": "icons/plugin.yolink.png",
+        "sha256": "e618c4e50d1db07e96a94657f62cd514e66497b190d1b7865b5fd8b49ca55b00",
+        "size": 16912,
+        "type": "image/png",
+        "version": "0.2.13"
+      }
     },
     {
       "id": "plugin.zigbee",
