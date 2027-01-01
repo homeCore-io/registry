@@ -630,20 +630,6 @@
       "category": "Climate",
       "versions": [
         {
-          "version": "0.2.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-mysa-v0.2.6/plugin.mysa-0.2.6-linux-x86_64.tar.zst",
-              "sha256": "957fd8246e0834361f8ec0ee49df43899bb5d5445813639c7b8d894a7a923481",
-              "key_id": "prod-1",
-              "size": 4077444
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.7",
           "artifacts": [
             {
@@ -670,8 +656,29 @@
             }
           ],
           "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-mysa-v0.2.9/plugin.mysa-0.2.9-linux-x86_64.tar.zst",
+              "sha256": "5b3dd29c1e633002df4768df1e8d001a33f39f68ede649d5d18c1369afa2c5db",
+              "key_id": "prod-1",
+              "size": 4190782
+            }
+          ],
+          "min_core": "0.3.5"
         }
-      ]
+      ],
+      "icon": {
+        "path": "icons/plugin.mysa.png",
+        "sha256": "f422d75acfdb9271f8a8bd93c248b7d8829c7cc02f81d5f8ec2275e2ea5b8166",
+        "size": 60917,
+        "type": "image/png",
+        "version": "0.2.9"
+      }
     },
     {
       "id": "plugin.nuheat",
