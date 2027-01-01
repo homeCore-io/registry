@@ -1347,6 +1347,18 @@
     },
     {
       "kind": "node",
+      "version": "24.24.0",
+      "abi": "node24",
+      "os": "linux",
+      "arch": "aarch64",
+      "url": "https://github.com/homeCore-io/interpreters/releases/download/node-24.24.0/node-24.24.0-linux-aarch64.tar.zst",
+      "sha256": "07b65077c4691363d39ef7b66e47e4c24620b5f6effe51fe7a2c9605639bf7ef",
+      "size": 33213491,
+      "key_id": "prod-1",
+      "upstream": "v24.24.0"
+    },
+    {
+      "kind": "node",
       "version": "24.22.3",
       "abi": "node24",
       "os": "linux",
