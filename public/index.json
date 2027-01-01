@@ -802,20 +802,6 @@
       "category": "Media",
       "versions": [
         {
-          "version": "0.2.7",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-roku-v0.2.7/plugin.roku-0.2.7-linux-x86_64.tar.zst",
-              "sha256": "15ef65408f13a848ae12537a7c08ee4b9b3267086ecc57407282ea412761c3f7",
-              "key_id": "prod-1",
-              "size": 4226732
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.8",
           "artifacts": [
             {
@@ -842,9 +828,30 @@
             }
           ],
           "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.10",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-roku-v0.2.10/plugin.roku-0.2.10-linux-x86_64.tar.zst",
+              "sha256": "195f6c824e1880c6cc59d0a33de9a1cf75bfcc74e7b127c745ec664c00163a3d",
+              "key_id": "prod-1",
+              "size": 4276522
+            }
+          ],
+          "min_core": "0.3.5"
         }
       ],
-      "single_instance": true
+      "single_instance": true,
+      "icon": {
+        "path": "icons/plugin.roku.png",
+        "sha256": "bd1941a97f11c0aead845f55fe1bb07d9f108b4c19fcf9e854f61728ccf20a86",
+        "size": 21828,
+        "type": "image/png",
+        "version": "0.2.10"
+      }
     },
     {
       "id": "plugin.sonos",
