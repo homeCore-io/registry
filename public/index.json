@@ -122,32 +122,6 @@
       "category": "Devices",
       "versions": [
         {
-          "version": "0.1.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.6/plugin.esphome-0.1.6-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "5ea7b802cc912f691f88d1d40eaa5d185b03f4c5778db82a705f75dd4e7a6ea8",
-              "key_id": "prod-1",
-              "size": 8965966,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.6/plugin.esphome-0.1.6-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "936563b60850863f2961ed9a5e3c0f4f06b0cbf727a1bb5f6c998d16b498864e",
-              "key_id": "prod-1",
-              "size": 9133413,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.1.7",
           "artifacts": [
             {
@@ -198,9 +172,32 @@
             }
           ],
           "min_core": "0.3.7"
+        },
+        {
+          "version": "0.1.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/hc-plugins-py/releases/download/hc-esphome-v0.1.9/plugin.esphome-0.1.9-python-cp315-manylinux_2_28-x86_64.tar.zst",
+              "sha256": "0367b355b4adfb47916f80dde6f4a5c71ab8bd5bc5774acd72bdf33ed4f203d7",
+              "key_id": "prod-1",
+              "size": 9168704,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ],
+          "min_core": "0.3.7"
         }
       ],
-      "single_instance": true
+      "single_instance": true,
+      "icon": {
+        "path": "icons/plugin.esphome.png",
+        "sha256": "e31866d533118914be66d30aecff3a56b3b254f45f5ac69b312b13fd50ded0c0",
+        "size": 5010,
+        "type": "image/png",
+        "version": "0.1.9"
+      }
     },
     {
       "id": "plugin.espresense",
