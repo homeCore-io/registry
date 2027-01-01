@@ -65,20 +65,6 @@
       "category": "Weather",
       "versions": [
         {
-          "version": "0.2.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-ecowitt-v0.2.6/plugin.ecowitt-0.2.6-linux-x86_64.tar.zst",
-              "sha256": "768d12f85e7025eae6f484e90647e3859cdb6e7ce64820863244298cd2333708",
-              "key_id": "prod-1",
-              "size": 4321592
-            }
-          ],
-          "min_core": "0.3.5"
-        },
-        {
           "version": "0.2.7",
           "artifacts": [
             {
@@ -105,8 +91,29 @@
             }
           ],
           "min_core": "0.3.5"
+        },
+        {
+          "version": "0.2.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-ecowitt-v0.2.9/plugin.ecowitt-0.2.9-linux-x86_64.tar.zst",
+              "sha256": "91bd566bd25d214b841ec451674988e505603889e378e8b6359ae6d8ba3e1c17",
+              "key_id": "prod-1",
+              "size": 4416237
+            }
+          ],
+          "min_core": "0.3.5"
         }
-      ]
+      ],
+      "icon": {
+        "path": "icons/plugin.ecowitt.png",
+        "sha256": "e5499a283bedde6aa36350047833423e3aa5f396dc4991df3722f0ddf5c9293e",
+        "size": 54816,
+        "type": "image/png",
+        "version": "0.2.9"
+      }
     },
     {
       "id": "plugin.esphome",
