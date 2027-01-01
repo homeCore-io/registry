@@ -483,31 +483,6 @@
       "category": "Tools",
       "versions": [
         {
-          "version": "0.2.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.6/plugin.mcp-0.2.6-python-cp315-manylinux_2_28-aarch64.tar.zst",
-              "sha256": "5c6f1729f66693520595d060267981d48e39aff830146a6c943c6ab8f70c0b83",
-              "key_id": "prod-1",
-              "size": 13553308,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.6/plugin.mcp-0.2.6-python-cp315-manylinux_2_28-x86_64.tar.zst",
-              "sha256": "972c668915ada40e5db985fe3b98f8d1072b292fc05cca66af2c46c952d7f7ee",
-              "key_id": "prod-1",
-              "size": 13775058,
-              "runtime": "python",
-              "abi": "cp315-manylinux_2_28"
-            }
-          ]
-        },
-        {
           "version": "0.2.7",
           "artifacts": [
             {
@@ -556,9 +531,31 @@
               "abi": "cp315-manylinux_2_28"
             }
           ]
+        },
+        {
+          "version": "0.2.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-mcp/releases/download/v0.2.9/plugin.mcp-0.2.9-python-cp315-manylinux_2_28-aarch64.tar.zst",
+              "sha256": "782ac3d5f7585835ef8640821de4fc1dc776d54741fe4cf5cdb0e5c1124e5a53",
+              "key_id": "prod-1",
+              "size": 13660132,
+              "runtime": "python",
+              "abi": "cp315-manylinux_2_28"
+            }
+          ]
         }
       ],
-      "single_instance": true
+      "single_instance": true,
+      "icon": {
+        "path": "icons/plugin.mcp.svg",
+        "sha256": "ef45bb7aa77f683e6ccc04a8f1ae549375364ba80ca862ddf4cd5db7367acbd6",
+        "size": 378,
+        "type": "image/svg+xml",
+        "version": "0.2.9"
+      }
     },
     {
       "id": "plugin.mysa",
