@@ -8,20 +8,6 @@
       "category": "Lighting",
       "versions": [
         {
-          "version": "0.2.6",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-caseta-v0.2.6/plugin.caseta-0.2.6-linux-x86_64.tar.zst",
-              "sha256": "9d3e5ecf99772c8394f87c54605049d43de356e8b7e8c6cdc69ab3f572a14b75",
-              "key_id": "prod-1",
-              "size": 1911436
-            }
-          ],
-          "min_core": "0.3.7"
-        },
-        {
           "version": "0.2.7",
           "artifacts": [
             {
@@ -48,8 +34,29 @@
             }
           ],
           "min_core": "0.3.7"
+        },
+        {
+          "version": "0.2.9",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "x86_64",
+              "url": "https://github.com/homeCore-io/homeCore/releases/download/hc-caseta-v0.2.9/plugin.caseta-0.2.9-linux-x86_64.tar.zst",
+              "sha256": "0dd619faf4293885afbb2e145e2f535b8fc73a1c830fa39342a50244e5b6c7f8",
+              "key_id": "prod-1",
+              "size": 1989686
+            }
+          ],
+          "min_core": "0.3.7"
         }
-      ]
+      ],
+      "icon": {
+        "path": "icons/plugin.caseta.png",
+        "sha256": "07c8a0c460960c6c194c68570bc56ec00f001d98bd18cfb3af823678d2978861",
+        "size": 22062,
+        "type": "image/png",
+        "version": "0.2.9"
+      }
     },
     {
       "id": "plugin.ecowitt",
