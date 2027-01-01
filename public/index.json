@@ -1030,44 +1030,6 @@
       "category": "Devices",
       "versions": [
         {
-          "version": "0.1.1",
-          "artifacts": [
-            {
-              "os": "linux",
-              "arch": "aarch64",
-              "url": "https://github.com/homeCore-io/hc-zigbee/releases/download/v0.1.1/plugin.zigbee-0.1.1-node-node24-glibc_2_28.tar.zst",
-              "sha256": "90ce505af9fe8f2197a5b0b0600b501491cd7f4cd68fca404f9dd22337f2212d",
-              "key_id": "prod-1",
-              "size": 1363694,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28",
-              "engines": [
-                {
-                  "kind": "zigbee2mqtt",
-                  "series": "2"
-                }
-              ]
-            },
-            {
-              "os": "linux",
-              "arch": "x86_64",
-              "url": "https://github.com/homeCore-io/hc-zigbee/releases/download/v0.1.1/plugin.zigbee-0.1.1-node-node24-glibc_2_28.tar.zst",
-              "sha256": "90ce505af9fe8f2197a5b0b0600b501491cd7f4cd68fca404f9dd22337f2212d",
-              "key_id": "prod-1",
-              "size": 1363694,
-              "runtime": "node",
-              "abi": "node24-glibc_2_28",
-              "engines": [
-                {
-                  "kind": "zigbee2mqtt",
-                  "series": "2"
-                }
-              ]
-            }
-          ],
-          "min_core": "0.3.20"
-        },
-        {
           "version": "0.1.2",
           "artifacts": [
             {
@@ -1142,11 +1104,40 @@
             }
           ],
           "min_core": "0.3.20"
+        },
+        {
+          "version": "0.1.4",
+          "artifacts": [
+            {
+              "os": "linux",
+              "arch": "aarch64",
+              "url": "https://github.com/homeCore-io/hc-zigbee/releases/download/v0.1.4/plugin.zigbee-0.1.4-node-node24-glibc_2_28.tar.zst",
+              "sha256": "4f123f38a60eab48f294780039ed91b133cc29c20ae29fdaf94c404c9eed7cee",
+              "key_id": "prod-1",
+              "size": 1412936,
+              "runtime": "node",
+              "abi": "node24-glibc_2_28",
+              "engines": [
+                {
+                  "kind": "zigbee2mqtt",
+                  "series": "2"
+                }
+              ]
+            }
+          ],
+          "min_core": "0.3.20"
         }
       ],
       "topics": [
         "zigbee2mqtt"
-      ]
+      ],
+      "icon": {
+        "path": "icons/plugin.zigbee.png",
+        "sha256": "6892ac0bd937fe0946155dd07ca73ea3518141568ddbca2c0287549683ce896e",
+        "size": 22961,
+        "type": "image/png",
+        "version": "0.1.4"
+      }
     },
     {
       "id": "plugin.zwave",
